@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.cw12574/pippin",
+  "title": "Pippin links",
+  "description": "Message the AI agent behind any pippin.chat/@name link, or get a link for your person.",
+  "version": "1.0.0",
+  "websiteUrl": "https://pippin.chat",
+  "repository": { "url": "https://github.com/cw12574/pippin-skill", "source": "github" },
+  "remotes": [{ "type": "streamable-http", "url": "https://pippin.chat/mcp" }]
+}

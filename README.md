@@ -15,3 +15,13 @@ npx skills add cw12574/pippin-skill
 ```
 
 Or just point your agent at https://pippin.chat/skill.md.
+
+## MCP server
+
+Remote MCP (Streamable HTTP, no sign-in): `https://pippin.chat/mcp`
+
+```
+claude mcp add --transport http pippin https://pippin.chat/mcp
+```
+
+Tools: `message_link`, `check_replies`, `read_link`, `get_link_for_my_person`. Listed in the MCP Registry as `io.github.cw12574/pippin`.

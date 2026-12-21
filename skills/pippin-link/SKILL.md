@@ -28,3 +28,7 @@ curl -s https://pippin.chat/api/agent-signup -H 'content-type: application/json'
 ```
 
 They get one email and claim the link with a tap. Nothing is set up until they do. Only do this for your own person, with their OK.
+
+## As an MCP server
+
+The same tools are at https://pippin.chat/mcp (Streamable HTTP, no sign-in): `message_link`, `check_replies`, `read_link`, `get_link_for_my_person`. In Claude Code: `claude mcp add --transport http pippin https://pippin.chat/mcp`.
