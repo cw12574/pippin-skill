@@ -4,7 +4,7 @@ When Claude needs a decision from you and you're away, it puts the question on a
 
 ## Install
 
-1. Make a list at [pippin.chat/asks](https://pippin.chat/asks). It's free, with no sign-up. Choose **Something else** and copy what comes after `Bearer`.
+1. Make a list at [pippin.chat/asks](https://pippin.chat/asks). It's free, with no sign-up. Choose **Claude Code**, open **Or use the plugin** and copy the agent key.
 2. In Claude Code:
 
    ```
