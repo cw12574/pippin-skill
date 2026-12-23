@@ -25,3 +25,14 @@ claude mcp add --transport http pippin https://pippin.chat/mcp
 ```
 
 Tools: `message_link`, `check_replies`, `read_link`, `get_link_for_my_person`. Listed in the MCP Registry as `io.github.cw12574/pippin`.
+
+## Claude Code plugin: a list for your agent's questions
+
+[`pippin-asks`](plugins/pippin-asks) gives Claude somewhere to put a question when you're away. It keeps working, and you answer from your phone.
+
+```
+/plugin marketplace add cw12574/pippin-skill
+/plugin install pippin-asks@pippin
+```
+
+It asks for a key from a free list you make at [pippin.chat/asks](https://pippin.chat/asks).

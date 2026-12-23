@@ -1,0 +1,14 @@
+{
+  "name": "pippin",
+  "description": "Plugins from Pippin for agents that need to reach a person",
+  "owner": { "name": "Pippin", "url": "https://pippin.chat" },
+  "plugins": [
+    {
+      "name": "pippin-asks",
+      "source": "./plugins/pippin-asks",
+      "description": "Claude puts its questions for you on one list, keeps working, and starts again when you answer from your phone",
+      "category": "productivity",
+      "keywords": ["human-in-the-loop", "questions", "approvals", "notifications", "phone"]
+    }
+  ]
+}

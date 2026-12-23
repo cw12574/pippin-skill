@@ -1,0 +1,21 @@
+{
+  "name": "pippin-asks",
+  "displayName": "Pippin questions list",
+  "version": "1.0.0",
+  "description": "Claude puts its questions for you on one list, keeps working, and starts again when you answer from your phone",
+  "author": { "name": "Pippin", "url": "https://pippin.chat" },
+  "homepage": "https://pippin.chat/asks",
+  "repository": "https://github.com/cw12574/pippin-skill",
+  "privacyPolicyUrl": "https://pippin.chat/privacy",
+  "license": "MIT",
+  "keywords": ["human-in-the-loop", "questions", "approvals", "notifications", "phone"],
+  "userConfig": {
+    "agent_key": {
+      "type": "string",
+      "title": "Agent key",
+      "description": "Make a free list at https://pippin.chat/asks (no sign-up), choose \"Something else\" and copy what comes after \"Bearer\". This key can only ask questions, never answer them. Don't paste your private list link here.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

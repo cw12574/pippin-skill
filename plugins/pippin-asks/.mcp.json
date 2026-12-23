@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "pippin-asks": {
+      "type": "http",
+      "url": "https://pippin.chat/asks/mcp",
+      "headers": { "Authorization": "Bearer ${user_config.agent_key}" }
+    }
+  }
+}
